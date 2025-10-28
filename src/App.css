@@ -1,38 +1,81 @@
-.App {
+body {
+  background: linear-gradient(120deg, #a1c4fd, #c2e9fb);
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
   text-align: center;
+  margin-top: 40px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.title {
+  color: #333;
+  font-size: 2.2em;
+  margin-bottom: 10px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.navbar {
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 20px;
+  background-color: #007bff;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.navbar a {
   color: white;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 6px 12px;
+  transition: background 0.3s;
 }
 
-.App-link {
-  color: #61dafb;
+.navbar a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+input[type="text"] {
+  padding: 8px;
+  width: 220px;
+  margin: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #28a745;
+  color: white;
+  padding: 8px 15px;
+  margin: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #218838;
+}
+
+.task-card {
+  background: white;
+  border-radius: 10px;
+  padding: 12px;
+  margin: 10px auto;
+  width: 350px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.status {
+  font-weight: bold;
+}
+
+.msg {
+  color: #155724;
+  font-weight: bold;
+  margin-top: 15px;
 }
